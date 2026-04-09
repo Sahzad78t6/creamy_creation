@@ -1,6 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
     const nav = document.querySelector('nav');
-    
+
     // Sticky Header
     window.addEventListener('scroll', () => {
         if (window.scrollY > 50) {
@@ -39,7 +39,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     `;
     document.head.appendChild(style);
-    
+
     // Smooth scrolling
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function (e) {
@@ -58,4 +58,4 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 // Shared API URL
-const API_URL = 'http://localhost:5000/api';
+const API_URL = 'https://creamy-creation.onrender.com/api';

@@ -54,7 +54,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // API Base URL
-    const API_URL = 'http://localhost:5000/api';
+    const API_URL = 'https://creamy-creation.onrender.com/api';
 
     // Fetch and Render Products
     async function fetchProducts() {
